@@ -7,6 +7,9 @@ import Layout from "./layout.jsx";
 import Home from "./pages/home.jsx";
 import Contact from "./pages/contact.jsx";
 import About from "./pages/about.jsx";
+import Cart from "./pages/Cart.jsx";
+import Checkout from "./pages/Checkout.jsx";
+import Paymoney from "./pages/Paymoney.jsx";
 
 //create routes my pages
 const router = createBrowserRouter([
@@ -23,6 +26,9 @@ const router = createBrowserRouter([
         path: "about",
         element: <About />,
       },
+      {path:"cart", element:<Cart/>},
+      {path:"Checkout", element:<Checkout/>},
+      {path:"Paymoney", element:<Paymoney/>},
     ],
   },
 ]);

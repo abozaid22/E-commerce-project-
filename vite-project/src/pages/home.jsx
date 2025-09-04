@@ -4,7 +4,7 @@ const Home = () => {
     return (
         <div>
             <h1>home</h1>
-            <div className="flex w-[400px] justify-around ">
+            <div className="flex w-[300px] justify-around ">
                 <Link to='/'>home</Link>
                 <Link to='/about'>about</Link>
                 <Link to='/contact'>contact</Link>
